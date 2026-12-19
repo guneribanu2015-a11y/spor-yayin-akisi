@@ -1,540 +1,7 @@
 {
- "guncelleme": "2026-12-18 22:37",
+ "guncelleme": "2026-12-19 12:00",
  "kaynak": "sporekrani.com",
  "maclar": [
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "21:30",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Olympiakos - Partizan",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:00",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Bayern Münih - Panathinaikos",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:00",
-   "spor": "Dart",
-   "lig": "PDC Dünya Dart Şampiyonasi",
-   "karsilasma": "M.Mansell - C.Crabtree",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:30",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Baskonia - Paris",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:30",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Kizilyildiz - Beşiktaş Fuzul",
-   "kanal": "S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:30",
-   "spor": "Futbol",
-   "lig": "Almanya Bundesliga",
-   "karsilasma": "Bayern Münih - Werder Bremen",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:30",
-   "spor": "Hentbol",
-   "lig": "Hentbol Kadinlar Avrupa Şampiyonasi",
-   "karsilasma": "Norveç - Fransa",
-   "kanal": "TRT Spor Yildiz",
-   "platform": [
-    "Digiturk",
-    "Kablo TV",
-    "Tivibu",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:45",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Barcelona - Virtus Bologna",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:45",
-   "spor": "Dart",
-   "lig": "PDC Dünya Dart Şampiyonasi",
-   "karsilasma": "K.Barry - F.Sherrock",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:45",
-   "spor": "Futbol",
-   "lig": "İtalya Serie A",
-   "karsilasma": "Lecce - Inter",
-   "kanal": "S Sport Plus, S Sport 2",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:45",
-   "spor": "Futbol",
-   "lig": "Fransa Kupasi",
-   "karsilasma": "Oberlauterbach - Strasbourg",
-   "kanal": "beIN Sports 4",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "22:45",
-   "spor": "Futbol",
-   "lig": "Fransa Kupasi",
-   "karsilasma": "Stade Bordelais - Lorient",
-   "kanal": "beIN Sports 3",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "23:00",
-   "spor": "Futbol",
-   "lig": "İngiltere Championship",
-   "karsilasma": "WBA - Sheffield Utd",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-18",
-   "gun": "Cuma",
-   "saat": "23:30",
-   "spor": "Dart",
-   "lig": "PDC Dünya Dart Şampiyonasi",
-   "karsilasma": "M.van Gerwen - J.Marques",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "00:15",
-   "spor": "Dart",
-   "lig": "PDC Dünya Dart Şampiyonasi",
-   "karsilasma": "W.O'Connor - L.Wen",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Miami Heat - LA Clippers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Charlotte Hornets - OKC Thunder",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Washington Wizards - New York Knicks",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Boston Celtics - Utah Jazz",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Brooklyn Nets - Orlando Magic",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Detroit Pistons - Cleveland Cavaliers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Toronto Raptors - GS Warriors",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "04:00",
-   "spor": "Amerikan Futbolu",
-   "lig": "NCAA Amerikan Futbolu",
-   "karsilasma": "BYU Cougars - Indiana Hoosiers",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Memphis Grizzlies - Houston Rockets",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Milwaukee Bucks - Phoenix Suns",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Minnesota TW - LA Lakers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "NO Pelicans - Sacramento Kings",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "SA Spurs - Chicago Bulls",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "05:00",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "M.Abevi - D.Dzhabrailov",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "05:30",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "F.Fairtex - D.Souza Jr.",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "06:00",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "P.Dantas - A.Umarov",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "06:30",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "Kana - Y.Yau Pui",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "07:00",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "O.Rae Yoon - E.Sanchez",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "07:00",
-   "spor": "Futbol",
-   "lig": "Avustralya A Ligi",
-   "karsilasma": "Wellington Phoenix - Auckland FC",
-   "kanal": "A-Leagues Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "07:30",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "A.Cesar - V.Anh Do",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "08:00",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "S.Pran49 - J.Estupinan",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "08:30",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "D.Reis - B.Oliveira",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "09:00",
-   "spor": "Dövüş Sporları",
-   "lig": "One Championship Dövüş Serisi",
-   "karsilasma": "R.Bravo - B.Kouyate",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "09:00",
-   "spor": "Futbol",
-   "lig": "Avustralya A Ligi",
-   "karsilasma": "Brisbane Roar - WS Wanderers",
-   "kanal": "A-Leagues Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "10:00",
-   "spor": "Voleybol",
-   "lig": "TVF Kadinlar 2. Lig",
-   "karsilasma": "Yedidağ - Ahmet Hamdi Tanpınar Ortaokulu",
-   "kanal": "TVF Voleybol TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
   {
    "tarih": "2026-12-19",
    "gun": "Cumartesi",
@@ -714,7 +181,7 @@
    "saat": "13:00",
    "spor": "Futbol",
    "lig": "Suwen Kadinlar Futbol Ligi",
-   "karsilasma": "Kayserispor - Hakkarigücü",
+   "karsilasma": "Kayseri Kadin FK - Hakkarigücü",
    "kanal": "TFF Youtube",
    "platform": [
     "Youtube",
@@ -729,9 +196,8 @@
    "spor": "Voleybol",
    "lig": "TVF Efeler Ligi",
    "karsilasma": "Gebze Bld. - Galatasaray",
-   "kanal": "tabii Spor",
+   "kanal": "tabii Spor 6",
    "platform": [
-    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": false
@@ -942,6 +408,20 @@
    "tarih": "2026-12-19",
    "gun": "Cumartesi",
    "saat": "15:00",
+   "spor": "Futbol",
+   "lig": "İran Pro Lig",
+   "karsilasma": "Sanat Naft - Zob Ahan Isfahan",
+   "kanal": "Sorkhabi Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-19",
+   "gun": "Cumartesi",
+   "saat": "15:00",
    "spor": "Voleybol",
    "lig": "TVF Kadinlar 1. Lig",
    "karsilasma": "Altınordu - Fenerbahçe Medicana",
@@ -1008,6 +488,20 @@
     "İnternet"
    ],
    "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-19",
+   "gun": "Cumartesi",
+   "saat": "15:45",
+   "spor": "Futbol",
+   "lig": "İran Pro Lig",
+   "karsilasma": "Golgohar - Persepolis",
+   "kanal": "Sorkhabi Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
   },
   {
    "tarih": "2026-12-19",
@@ -1339,6 +833,19 @@
    "tarih": "2026-12-19",
    "gun": "Cumartesi",
    "saat": "17:30",
+   "spor": "Buz Hokeyi",
+   "lig": "Intercity Buz Hokeyi Süper Ligi",
+   "karsilasma": "Yükseliş SK - İstanbul BB",
+   "kanal": "Buz Hokeyi TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-19",
+   "gun": "Cumartesi",
+   "saat": "17:30",
    "spor": "Futbol",
    "lig": "Almanya Bundesliga",
    "karsilasma": "Augsburg - Paderborn",
@@ -1532,19 +1039,6 @@
    "gun": "Cumartesi",
    "saat": "18:30",
    "spor": "Buz Hokeyi",
-   "lig": "Intercity Buz Hokeyi Süper Ligi",
-   "karsilasma": "Yükseliş SK - İstanbul BB",
-   "kanal": "Buz Hokeyi TV",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-19",
-   "gun": "Cumartesi",
-   "saat": "18:30",
-   "spor": "Buz Hokeyi",
    "lig": "TBHF Kadinlar Süper Ligi",
    "karsilasma": "TED Kocaeli - İstanbul BB",
    "kanal": "Buz Hokeyi TV",
@@ -1667,9 +1161,11 @@
    "spor": "Voleybol",
    "lig": "TVF Efeler Ligi",
    "karsilasma": "Fenerbahçe Medicana - Sultanbeyli Bld.",
-   "kanal": "TRT Spor Yildiz",
+   "kanal": "FB TV",
    "platform": [
+    "D Smart",
     "Digiturk",
+    "Fil Box",
     "Kablo TV",
     "Tivibu",
     "Turkcell TV+",
@@ -1731,6 +1227,20 @@
     "İnternet"
    ],
    "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-19",
+   "gun": "Cumartesi",
+   "saat": "20:00",
+   "spor": "Basketbol",
+   "lig": "İspanya Basketbol Ligi",
+   "karsilasma": "Murcia - SP Burgos",
+   "kanal": "Smart Spor 2, Spor Smart 2",
+   "platform": [
+    "D Smart",
+    "İnternet"
+   ],
+   "sifresiz": false
   },
   {
    "tarih": "2026-12-19",
@@ -1812,6 +1322,20 @@
    "karsilasma": "Perugia - Sirjan",
    "kanal": "S Sport Plus",
    "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-19",
+   "gun": "Cumartesi",
+   "saat": "21:30",
+   "spor": "Basketbol",
+   "lig": "İspanya Basketbol Ligi",
+   "karsilasma": "Unicaja Malaga - Joventut Badalona",
+   "kanal": "Spor Smart, Smart Spor HD",
+   "platform": [
+    "D Smart",
     "İnternet"
    ],
    "sifresiz": false
@@ -2202,6 +1726,20 @@
     "İnternet"
    ],
    "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-20",
+   "gun": "Pazar",
+   "saat": "14:30",
+   "spor": "Basketbol",
+   "lig": "İspanya Basketbol Ligi",
+   "karsilasma": "Valencia Basket - La Laguna Tenerife",
+   "kanal": "Spor Smart, Smart Spor HD",
+   "platform": [
+    "D Smart",
+    "İnternet"
+   ],
+   "sifresiz": false
   },
   {
    "tarih": "2026-12-20",
@@ -5153,6 +4691,86 @@
    "karsilasma": "J.Paul - C.Doumbe",
    "kanal": "S Sport Plus",
    "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-25",
+   "gun": "Cuma",
+   "saat": "17:00",
+   "spor": "Basketbol",
+   "lig": "TBF Kadinlar Türkiye Kupasi",
+   "karsilasma": "Galatasaray - Botaş",
+   "kanal": "HT Spor",
+   "platform": [
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-25",
+   "gun": "Cuma",
+   "saat": "19:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol Süper Ligi",
+   "karsilasma": "Bahçeşehir Klj - Trabzonspor",
+   "kanal": "beIN Sports 5",
+   "platform": [
+    "Digiturk",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-25",
+   "gun": "Cuma",
+   "saat": "20:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "New York Knicks - SA Spurs",
+   "kanal": "Prime Video, S Sport Plus, S Sport",
+   "platform": [
+    "Disney Plus",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-25",
+   "gun": "Cuma",
+   "saat": "20:30",
+   "spor": "Basketbol",
+   "lig": "TBF Kadinlar Türkiye Kupasi",
+   "karsilasma": "Fenerbahçe Tarfin - Nesibe Aydın",
+   "kanal": "HT Spor",
+   "platform": [
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-25",
+   "gun": "Cuma",
+   "saat": "22:30",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Boston Celtics - Miami Heat",
+   "kanal": "Prime Video, S Sport Plus, S Sport",
+   "platform": [
+    "Disney Plus",
+    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": false
