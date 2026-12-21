@@ -1,384 +1,7 @@
 {
- "guncelleme": "2026-12-20 22:11",
+ "guncelleme": "2026-12-21 13:19",
  "kaynak": "sporekrani.com",
  "maclar": [
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "20:30",
-   "spor": "Basketbol",
-   "lig": "Basketbol Süper Ligi",
-   "karsilasma": "Esenler Erokspor - Beşiktaş Fuzul",
-   "kanal": "beIN Sports 5",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "20:30",
-   "spor": "Futbol",
-   "lig": "İspanya La Liga",
-   "karsilasma": "Alaves - Elche",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "20:30",
-   "spor": "Futbol",
-   "lig": "İspanya La Liga",
-   "karsilasma": "Getafe - Levante",
-   "kanal": "S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "20:45",
-   "spor": "Buz Hokeyi",
-   "lig": "TBHF Kadinlar Süper Ligi",
-   "karsilasma": "İstanbul BB - Buz Adamlar GSK",
-   "kanal": "Buz Hokeyi TV",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "21:00",
-   "spor": "Amerikan Futbolu",
-   "lig": "NFL",
-   "karsilasma": "Houston Texans - JV Jaguars",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "21:00",
-   "spor": "Basketbol",
-   "lig": "Fransa Basketbol Ligi LNB",
-   "karsilasma": "Paris - Dijon",
-   "kanal": "Euroleague TV",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "21:00",
-   "spor": "Basketbol",
-   "lig": "NCAA",
-   "karsilasma": "Florida State - Houston Cougars",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "21:00",
-   "spor": "Basketbol",
-   "lig": "İspanya Basketbol Ligi",
-   "karsilasma": "Zaragoza - Real Madrid",
-   "kanal": "Spor Smart, Smart Spor HD",
-   "platform": [
-    "D Smart",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "21:30",
-   "spor": "Basketbol",
-   "lig": "İtalya Basketbol Ligi",
-   "karsilasma": "Reggiana - Virtus Bologna",
-   "kanal": "İtalya Basketbol Ligi Youtube, Euroleague TV",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "21:30",
-   "spor": "Futbol",
-   "lig": "Almanya Bundesliga",
-   "karsilasma": "Schalke 04 - Monchengladbach",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "22:00",
-   "spor": "Futbol",
-   "lig": "Hollanda Eredivisie",
-   "karsilasma": "PSV - Zwolle",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "22:45",
-   "spor": "Futbol",
-   "lig": "İtalya Serie A",
-   "karsilasma": "Atalanta - Napoli",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "23:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Brooklyn Nets - Washington Wizards",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "23:00",
-   "spor": "Basketbol",
-   "lig": "NCAA",
-   "karsilasma": "Virginia Cavaliers - Uconn",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "23:00",
-   "spor": "Futbol",
-   "lig": "İspanya La Liga",
-   "karsilasma": "Deportivo - Real Madrid",
-   "kanal": "S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "23:00",
-   "spor": "Futbol",
-   "lig": "İspanya La Liga 2",
-   "karsilasma": "Castellon - Granada",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "23:00",
-   "spor": "Futbol",
-   "lig": "Fransa Kupasi",
-   "karsilasma": "Lens - Reipertswiller",
-   "kanal": "beIN Sports 4",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "gun": "Pazar",
-   "saat": "23:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Toronto Raptors - Houston Rockets",
-   "kanal": "Prime Video, S Sport Plus, S Sport 2",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "00:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Memphis Grizzlies - Phoenix Suns",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "00:25",
-   "spor": "Amerikan Futbolu",
-   "lig": "NFL",
-   "karsilasma": "Las Vegas Raiders - Denver Broncos",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "02:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Cleveland Cavaliers - Utah Jazz",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "02:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Miami Heat - Sacramento Kings",
-   "kanal": "Prime Video, S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Atlanta Hawks - OKC Thunder",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "NO Pelicans - SA Spurs",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Boston Celtics - Detroit Pistons",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Milwaukee Bucks - GS Warriors",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "06:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "LA Clippers - Indiana Pacers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-21",
-   "gun": "Pazartesi",
-   "saat": "11:00",
-   "spor": "Futbol",
-   "lig": "Avustralya A Ligi",
-   "karsilasma": "Macarthur Bulls - CC Mariners",
-   "kanal": "A-Leagues Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
   {
    "tarih": "2026-12-21",
    "gun": "Pazartesi",
@@ -408,6 +31,45 @@
   {
    "tarih": "2026-12-21",
    "gun": "Pazartesi",
+   "saat": "15:30",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "W.O'Connor - R.Edhouse",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-21",
+   "gun": "Pazartesi",
+   "saat": "16:15",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "K.Ratajski - C.Perez",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-21",
+   "gun": "Pazartesi",
+   "saat": "17:00",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "A.Gawlas - C.Manby",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-21",
+   "gun": "Pazartesi",
    "saat": "17:00",
    "spor": "Futbol",
    "lig": "Trendyol 1. Lig",
@@ -422,6 +84,19 @@
     "İnternet"
    ],
    "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-21",
+   "gun": "Pazartesi",
+   "saat": "17:45",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "R.Cross - R.Pietreczko",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
   },
   {
    "tarih": "2026-12-21",
@@ -460,18 +135,14 @@
    "gun": "Pazartesi",
    "saat": "20:00",
    "spor": "Futbol",
-   "lig": "Suudi Arabistan Pro Lig",
-   "karsilasma": "Al Ittihad - Al Shabab",
-   "kanal": "HT Spor",
+   "lig": "Trendyol Süper Lig",
+   "karsilasma": "Trabzonspor - Kocaelispor",
+   "kanal": "beIN Sports 1",
    "platform": [
-    "D Smart",
     "Digiturk",
-    "Kablo TV",
-    "Tivibu",
-    "Turkcell TV+",
     "İnternet"
    ],
-   "sifresiz": true
+   "sifresiz": false
   },
   {
    "tarih": "2026-12-21",
@@ -496,14 +167,18 @@
    "gun": "Pazartesi",
    "saat": "20:00",
    "spor": "Futbol",
-   "lig": "Trendyol Süper Lig",
-   "karsilasma": "Trabzonspor - Kocaelispor",
-   "kanal": "beIN Sports 1",
+   "lig": "Suudi Arabistan Pro Lig",
+   "karsilasma": "Al Ittihad - Al Shabab",
+   "kanal": "HT Spor",
    "platform": [
+    "D Smart",
     "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
     "İnternet"
    ],
-   "sifresiz": false
+   "sifresiz": true
   },
   {
    "tarih": "2026-12-21",
@@ -515,6 +190,32 @@
    "kanal": "beIN Sports 4",
    "platform": [
     "Digiturk",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-21",
+   "gun": "Pazartesi",
+   "saat": "22:00",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "M.Schindler - K.Sedlacek",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-21",
+   "gun": "Pazartesi",
+   "saat": "22:45",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "J.Hunt - A.Self",
+   "kanal": "S Sport Plus",
+   "platform": [
     "İnternet"
    ],
    "sifresiz": false
@@ -551,6 +252,19 @@
   {
    "tarih": "2026-12-21",
    "gun": "Pazartesi",
+   "saat": "23:30",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "L.Humphries - B.Brooks",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-21",
+   "gun": "Pazartesi",
    "saat": "23:45",
    "spor": "Futbol",
    "lig": "Portekiz Liga NOS",
@@ -558,6 +272,32 @@
    "kanal": "beIN Sports 4",
    "platform": [
     "Digiturk",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-22",
+   "gun": "Salı",
+   "saat": "00:15",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "A.Aspinall - C.Rydz",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-22",
+   "gun": "Salı",
+   "saat": "03:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Charlotte Hornets - Philadelphia 76ers",
+   "kanal": "Prime Video",
+   "platform": [
     "İnternet"
    ],
    "sifresiz": false
@@ -583,7 +323,7 @@
    "saat": "03:00",
    "spor": "Basketbol",
    "lig": "NBA",
-   "karsilasma": "Charlotte Hornets - Philadelphia 76ers",
+   "karsilasma": "Orlando Magic - Sacramento Kings",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -608,8 +348,8 @@
    "gun": "Salı",
    "saat": "03:00",
    "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Orlando Magic - Sacramento Kings",
+   "lig": "NCAA",
+   "karsilasma": "Duke - Texas Tech",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -875,7 +615,7 @@
    "spor": "Futbol",
    "lig": "Ziraat Türkiye Kupasi ZTK",
    "karsilasma": "Adanaspor - Amedspor",
-   "kanal": "A Spor",
+   "kanal": "A Haber",
    "platform": [
     "D Smart",
     "Digiturk",
@@ -909,11 +649,15 @@
    "gun": "Salı",
    "saat": "19:00",
    "spor": "Basketbol",
-   "lig": "FIBA Europe Cup",
-   "karsilasma": "Kolossos Rhodes - Rilski Sportist",
-   "kanal": "FIBA TV",
+   "lig": "Eurocup",
+   "karsilasma": "Bahçeşehir Klj - KK Bosna",
+   "kanal": "TRT Spor",
    "platform": [
-    "Youtube",
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": true
@@ -923,22 +667,9 @@
    "gun": "Salı",
    "saat": "19:00",
    "spor": "Basketbol",
-   "lig": "Eurocup",
-   "karsilasma": "Bahçeşehir Klj - KK Bosna",
-   "kanal": "Euroleague TV",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-22",
-   "gun": "Salı",
-   "saat": "19:00",
-   "spor": "Voleybol",
-   "lig": "TVF Efeler Ligi",
-   "karsilasma": "Onikişubat Belediyespor - Alanya Bld.",
-   "kanal": "TVF Voleybol TV Youtube",
+   "lig": "FIBA Europe Cup",
+   "karsilasma": "Kolossos Rhodes - Rilski Sportist",
+   "kanal": "FIBA TV",
    "platform": [
     "Youtube",
     "İnternet"
@@ -962,11 +693,11 @@
   {
    "tarih": "2026-12-22",
    "gun": "Salı",
-   "saat": "20:00",
-   "spor": "Basketbol",
-   "lig": "FIBA Europe Cup",
-   "karsilasma": "Szolnoki Olaj - Oostende",
-   "kanal": "FIBA TV",
+   "saat": "19:00",
+   "spor": "Voleybol",
+   "lig": "TVF Efeler Ligi",
+   "karsilasma": "Onikişubat Belediyespor - Alanya Bld.",
+   "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
     "İnternet"
@@ -978,15 +709,38 @@
    "gun": "Salı",
    "saat": "20:00",
    "spor": "Basketbol",
-   "lig": "FIBA Şampiyonlar Ligi",
-   "karsilasma": "JSF Nanterre - Trabzonspor",
-   "kanal": "TRT Spor",
+   "lig": "Euroleague",
+   "karsilasma": "Beşiktaş Fuzul - Fenerbahçe Tarfin",
+   "kanal": "S Sport Plus, S Sport",
    "platform": [
-    "D Smart",
-    "Digiturk",
-    "Kablo TV",
-    "Tivibu",
+    "Disney Plus",
     "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-22",
+   "gun": "Salı",
+   "saat": "20:00",
+   "spor": "Basketbol",
+   "lig": "Eurocup",
+   "karsilasma": "BC Lietkabelis - Balkan",
+   "kanal": "Euroleague TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-22",
+   "gun": "Salı",
+   "saat": "20:00",
+   "spor": "Basketbol",
+   "lig": "Eurocup",
+   "karsilasma": "Neptunas - Buducnost",
+   "kanal": "Euroleague TV",
+   "platform": [
     "İnternet"
    ],
    "sifresiz": true
@@ -997,7 +751,7 @@
    "saat": "20:00",
    "spor": "Basketbol",
    "lig": "FIBA Europe Cup",
-   "karsilasma": "Tartu Ulikool - Wurzburg",
+   "karsilasma": "Dinamo Bükreş - Zielona Gora",
    "kanal": "FIBA TV",
    "platform": [
     "Youtube",
@@ -1025,7 +779,7 @@
    "saat": "20:00",
    "spor": "Basketbol",
    "lig": "FIBA Europe Cup",
-   "karsilasma": "Dinamo Bükreş - Zielona Gora",
+   "karsilasma": "Szolnoki Olaj - Oostende",
    "kanal": "FIBA TV",
    "platform": [
     "Youtube",
@@ -1038,10 +792,11 @@
    "gun": "Salı",
    "saat": "20:00",
    "spor": "Basketbol",
-   "lig": "Eurocup",
-   "karsilasma": "Neptunas - Buducnost",
-   "kanal": "Euroleague TV",
+   "lig": "FIBA Europe Cup",
+   "karsilasma": "Tartu Ulikool - Wurzburg",
+   "kanal": "FIBA TV",
    "platform": [
+    "Youtube",
     "İnternet"
    ],
    "sifresiz": true
@@ -1051,28 +806,17 @@
    "gun": "Salı",
    "saat": "20:00",
    "spor": "Basketbol",
-   "lig": "Eurocup",
-   "karsilasma": "BC Lietkabelis - Balkan",
-   "kanal": "Euroleague TV",
+   "lig": "FIBA Şampiyonlar Ligi",
+   "karsilasma": "JSF Nanterre - Trabzonspor",
+   "kanal": "TRT Spor Yildiz",
    "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-22",
-   "gun": "Salı",
-   "saat": "20:00",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Beşiktaş Fuzul - Fenerbahçe Tarfin",
-   "kanal": "S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
     "Turkcell TV+",
     "İnternet"
    ],
-   "sifresiz": false
+   "sifresiz": true
   },
   {
    "tarih": "2026-12-22",
@@ -1097,25 +841,10 @@
    "gun": "Salı",
    "saat": "21:00",
    "spor": "Basketbol",
-   "lig": "FIBA Europe Cup",
-   "karsilasma": "MZT Skopje - Dziki Warszawa",
-   "kanal": "FIBA TV",
+   "lig": "Eurocup",
+   "karsilasma": "Aris - Rostock",
+   "kanal": "Euroleague TV",
    "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-22",
-   "gun": "Salı",
-   "saat": "21:00",
-   "spor": "Basketbol",
-   "lig": "FIBA Europe Cup",
-   "karsilasma": "Patrioti Levice - Basquet Girona",
-   "kanal": "FIBA TV",
-   "platform": [
-    "Youtube",
     "İnternet"
    ],
    "sifresiz": true
@@ -1139,7 +868,7 @@
    "saat": "21:00",
    "spor": "Basketbol",
    "lig": "Eurocup",
-   "karsilasma": "Aris - Rostock",
+   "karsilasma": "Energia Trento - JL Bourg",
    "kanal": "Euroleague TV",
    "platform": [
     "İnternet"
@@ -1151,10 +880,25 @@
    "gun": "Salı",
    "saat": "21:00",
    "spor": "Basketbol",
-   "lig": "Eurocup",
-   "karsilasma": "Energia Trento - JL Bourg",
-   "kanal": "Euroleague TV",
+   "lig": "FIBA Europe Cup",
+   "karsilasma": "Patrioti Levice - Basquet Girona",
+   "kanal": "FIBA TV",
    "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-22",
+   "gun": "Salı",
+   "saat": "21:00",
+   "spor": "Basketbol",
+   "lig": "FIBA Europe Cup",
+   "karsilasma": "MZT Skopje - Dziki Warszawa",
+   "kanal": "FIBA TV",
+   "platform": [
+    "Youtube",
     "İnternet"
    ],
    "sifresiz": true
@@ -1166,19 +910,6 @@
    "spor": "Basketbol",
    "lig": "Euroleague",
    "karsilasma": "Hapoel Tel Aviv - Partizan",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-22",
-   "gun": "Salı",
-   "saat": "22:00",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Asvel Villeurbanne - Barcelona",
    "kanal": "S Sport Plus",
    "platform": [
     "İnternet"
@@ -1204,12 +935,11 @@
    "tarih": "2026-12-22",
    "gun": "Salı",
    "saat": "22:00",
-   "spor": "ESpor",
-   "lig": "TEFL Türkiye Espor Futbol Ligi",
-   "karsilasma": "Samsunspor - Fenerbahçe",
-   "kanal": "TEFL Youtube",
+   "spor": "Basketbol",
+   "lig": "Euroleague",
+   "karsilasma": "Asvel Villeurbanne - Barcelona",
+   "kanal": "S Sport Plus",
    "platform": [
-    "Youtube",
     "İnternet"
    ],
    "sifresiz": false
@@ -1220,7 +950,7 @@
    "saat": "22:00",
    "spor": "ESpor",
    "lig": "TEFL Türkiye Espor Futbol Ligi",
-   "karsilasma": "Gaziantep FK - Galatasaray",
+   "karsilasma": "Bursaspor - Kocaelispor",
    "kanal": "TEFL Youtube",
    "platform": [
     "Youtube",
@@ -1248,7 +978,21 @@
    "saat": "22:00",
    "spor": "ESpor",
    "lig": "TEFL Türkiye Espor Futbol Ligi",
-   "karsilasma": "Bursaspor - Kocaelispor",
+   "karsilasma": "Gaziantep FK - Galatasaray",
+   "kanal": "TEFL Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-22",
+   "gun": "Salı",
+   "saat": "22:00",
+   "spor": "ESpor",
+   "lig": "TEFL Türkiye Espor Futbol Ligi",
+   "karsilasma": "Samsunspor - Fenerbahçe",
    "kanal": "TEFL Youtube",
    "platform": [
     "Youtube",
@@ -1302,11 +1046,16 @@
    "spor": "Futbol",
    "lig": "İtalya Süper Kupa",
    "karsilasma": "Inter - Lazio",
-   "kanal": "S Sport Plus",
+   "kanal": "TRT Spor, S Sport Plus",
    "platform": [
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
     "İnternet"
    ],
-   "sifresiz": false
+   "sifresiz": true
   },
   {
    "tarih": "2026-12-23",
@@ -1420,7 +1169,7 @@
    "spor": "Futbol",
    "lig": "Ziraat Türkiye Kupasi ZTK",
    "karsilasma": "Erzurumspor - Antalyaspor",
-   "kanal": "A Spor",
+   "kanal": "A Haber",
    "platform": [
     "D Smart",
     "Digiturk",
@@ -1574,10 +1323,28 @@
    "saat": "20:00",
    "spor": "Basketbol",
    "lig": "FIBA Europe Cup",
-   "karsilasma": "CSM Oradea - Mykonos",
+   "karsilasma": "Petrolina AEK - Iraklis Saloniki",
    "kanal": "FIBA TV",
    "platform": [
     "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-23",
+   "gun": "Çarşamba",
+   "saat": "20:00",
+   "spor": "Basketbol",
+   "lig": "FIBA Şampiyonlar Ligi",
+   "karsilasma": "Galatasaray MCT Technic - BC Cibona",
+   "kanal": "TRT Spor",
+   "platform": [
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": true
@@ -1602,7 +1369,7 @@
    "saat": "20:00",
    "spor": "Basketbol",
    "lig": "FIBA Europe Cup",
-   "karsilasma": "Petrolina AEK - Iraklis Saloniki",
+   "karsilasma": "CSM Oradea - Mykonos",
    "kanal": "FIBA TV",
    "platform": [
     "Youtube",
@@ -1615,10 +1382,11 @@
    "gun": "Çarşamba",
    "saat": "20:00",
    "spor": "Basketbol",
-   "lig": "Eurocup",
-   "karsilasma": "Tofaş - Basket Napoli",
-   "kanal": "Euroleague TV",
+   "lig": "FIBA Europe Cup",
+   "karsilasma": "Opava - Promitheas",
+   "kanal": "FIBA TV",
    "platform": [
+    "Youtube",
     "İnternet"
    ],
    "sifresiz": true
@@ -1641,11 +1409,10 @@
    "gun": "Çarşamba",
    "saat": "20:00",
    "spor": "Basketbol",
-   "lig": "FIBA Europe Cup",
-   "karsilasma": "Opava - Promitheas",
-   "kanal": "FIBA TV",
+   "lig": "Eurocup",
+   "karsilasma": "Tofaş - Basket Napoli",
+   "kanal": "Euroleague TV",
    "platform": [
-    "Youtube",
     "İnternet"
    ],
    "sifresiz": true
@@ -1715,8 +1482,36 @@
    "gun": "Çarşamba",
    "saat": "21:00",
    "spor": "Basketbol",
+   "lig": "Euroleague",
+   "karsilasma": "Zalgiris Kaunas - Valencia Basket",
+   "kanal": "S Sport Plus, S Sport 2",
+   "platform": [
+    "Disney Plus",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-23",
+   "gun": "Çarşamba",
+   "saat": "21:00",
+   "spor": "Basketbol",
+   "lig": "Eurocup",
+   "karsilasma": "Ratiopharm Ulm - PAOK",
+   "kanal": "Euroleague TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-23",
+   "gun": "Çarşamba",
+   "saat": "21:00",
+   "spor": "Basketbol",
    "lig": "FIBA Europe Cup",
-   "karsilasma": "King Szczecin - Parnu",
+   "karsilasma": "Bashkimi - Körfez Basket",
    "kanal": "FIBA TV",
    "platform": [
     "Youtube",
@@ -1730,7 +1525,7 @@
    "saat": "21:00",
    "spor": "Basketbol",
    "lig": "FIBA Europe Cup",
-   "karsilasma": "Vienna - Nitra Blue Wings",
+   "karsilasma": "BC Prievidza - Geneva Lions",
    "kanal": "FIBA TV",
    "platform": [
     "Youtube",
@@ -1758,7 +1553,7 @@
    "saat": "21:00",
    "spor": "Basketbol",
    "lig": "FIBA Europe Cup",
-   "karsilasma": "Bashkimi - Körfez Basket",
+   "karsilasma": "King Szczecin - Parnu",
    "kanal": "FIBA TV",
    "platform": [
     "Youtube",
@@ -1771,36 +1566,8 @@
    "gun": "Çarşamba",
    "saat": "21:00",
    "spor": "Basketbol",
-   "lig": "Eurocup",
-   "karsilasma": "Ratiopharm Ulm - PAOK",
-   "kanal": "Euroleague TV",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-23",
-   "gun": "Çarşamba",
-   "saat": "21:00",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Zalgiris Kaunas - Valencia Basket",
-   "kanal": "S Sport Plus, S Sport 2",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-23",
-   "gun": "Çarşamba",
-   "saat": "21:00",
-   "spor": "Basketbol",
    "lig": "FIBA Europe Cup",
-   "karsilasma": "BC Prievidza - Geneva Lions",
+   "karsilasma": "Vienna - Nitra Blue Wings",
    "kanal": "FIBA TV",
    "platform": [
     "Youtube",
@@ -1813,11 +1580,23 @@
    "gun": "Çarşamba",
    "saat": "22:00",
    "spor": "Basketbol",
-   "lig": "FIBA Europe Cup",
-   "karsilasma": "Manchester Basketball - Valmiera Glass",
-   "kanal": "FIBA TV",
+   "lig": "Euroleague",
+   "karsilasma": "Kizilyildiz - Baskonia",
+   "kanal": "S Sport Plus",
    "platform": [
-    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-23",
+   "gun": "Çarşamba",
+   "saat": "22:00",
+   "spor": "Basketbol",
+   "lig": "Eurocup",
+   "karsilasma": "Le Mans Basket - Cedevita Olimpija",
+   "kanal": "Euroleague TV",
+   "platform": [
     "İnternet"
    ],
    "sifresiz": true
@@ -1840,26 +1619,14 @@
    "gun": "Çarşamba",
    "saat": "22:00",
    "spor": "Basketbol",
-   "lig": "Eurocup",
-   "karsilasma": "Le Mans Basket - Cedevita Olimpija",
-   "kanal": "Euroleague TV",
+   "lig": "FIBA Europe Cup",
+   "karsilasma": "Manchester Basketball - Valmiera Glass",
+   "kanal": "FIBA TV",
    "platform": [
+    "Youtube",
     "İnternet"
    ],
    "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-23",
-   "gun": "Çarşamba",
-   "saat": "22:00",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Kizilyildiz - Baskonia",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
   },
   {
    "tarih": "2026-12-23",
@@ -1948,7 +1715,7 @@
    "saat": "03:00",
    "spor": "Basketbol",
    "lig": "NBA",
-   "karsilasma": "Washington Wizards - Cleveland Cavaliers",
+   "karsilasma": "Atlanta Hawks - Detroit Pistons",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -1961,7 +1728,7 @@
    "saat": "03:00",
    "spor": "Basketbol",
    "lig": "NBA",
-   "karsilasma": "Atlanta Hawks - Detroit Pistons",
+   "karsilasma": "Washington Wizards - Cleveland Cavaliers",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -2039,7 +1806,7 @@
    "saat": "04:00",
    "spor": "Basketbol",
    "lig": "NBA",
-   "karsilasma": "Memphis Grizzlies - Toronto Raptors",
+   "karsilasma": "NO Pelicans - OKC Thunder",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -2065,7 +1832,7 @@
    "saat": "04:00",
    "spor": "Basketbol",
    "lig": "NBA",
-   "karsilasma": "NO Pelicans - OKC Thunder",
+   "karsilasma": "Memphis Grizzlies - Toronto Raptors",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -2167,7 +1934,7 @@
    "spor": "Futbol",
    "lig": "Ziraat Türkiye Kupasi ZTK",
    "karsilasma": "Göztepe - Çorum FK",
-   "kanal": "A Spor",
+   "kanal": "A Haber",
    "platform": [
     "D Smart",
     "Digiturk",
@@ -2203,7 +1970,7 @@
    "spor": "Futbol",
    "lig": "Ziraat Türkiye Kupasi ZTK",
    "karsilasma": "Beşiktaş - Eskişehirspor",
-   "kanal": "ATV",
+   "kanal": "A Haber",
    "platform": [
     "D Smart",
     "Digiturk",
@@ -2502,20 +2269,6 @@
    "gun": "Cumartesi",
    "saat": "15:30",
    "spor": "Basketbol",
-   "lig": "Basketbol Süper Ligi",
-   "karsilasma": "Galatasaray MCT Technic - Türk Telekom",
-   "kanal": "beIN Sports 5",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-26",
-   "gun": "Cumartesi",
-   "saat": "15:30",
-   "spor": "Basketbol",
    "lig": "Basketbol 1. Ligi",
    "karsilasma": "iLab Basketbol - Keçiören Bld",
    "kanal": "TBF TV Youtube",
@@ -2529,11 +2282,12 @@
    "tarih": "2026-12-26",
    "gun": "Cumartesi",
    "saat": "15:30",
-   "spor": "Futbol",
-   "lig": "İngiltere Premier Lig",
-   "karsilasma": "Aston Villa - Leeds United",
-   "kanal": "beIN Connect",
+   "spor": "Basketbol",
+   "lig": "Basketbol Süper Ligi",
+   "karsilasma": "Galatasaray MCT Technic - Türk Telekom",
+   "kanal": "beIN Sports 5",
    "platform": [
+    "Digiturk",
     "İnternet"
    ],
    "sifresiz": false
@@ -2546,6 +2300,19 @@
    "lig": "İngiltere Championship",
    "karsilasma": "Sheffield Utd - Middlesbrough",
    "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-26",
+   "gun": "Cumartesi",
+   "saat": "15:30",
+   "spor": "Futbol",
+   "lig": "İngiltere Premier Lig",
+   "karsilasma": "Aston Villa - Leeds United",
+   "kanal": "beIN Connect",
    "platform": [
     "İnternet"
    ],
@@ -2960,6 +2727,511 @@
    "spor": "Basketbol",
    "lig": "NBA",
    "karsilasma": "Atlanta Hawks - Charlotte Hornets",
+   "kanal": "Prime Video, S Sport Plus, S Sport",
+   "platform": [
+    "Disney Plus",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "01:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Utah Jazz - Indiana Pacers",
+   "kanal": "Prime Video",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "02:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Brooklyn Nets - NO Pelicans",
+   "kanal": "Prime Video",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "03:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Orlando Magic - Toronto Raptors",
+   "kanal": "Prime Video",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "04:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Chicago Bulls - Detroit Pistons",
+   "kanal": "Prime Video",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "04:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Dallas Mavericks - Phoenix Suns",
+   "kanal": "Prime Video",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "06:30",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "LA Clippers - Memphis Grizzlies",
+   "kanal": "Prime Video",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "10:00",
+   "spor": "Futbol",
+   "lig": "Avustralya A Ligi",
+   "karsilasma": "Melbourne City - Auckland FC",
+   "kanal": "A-Leagues Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "12:00",
+   "spor": "Futbol",
+   "lig": "Avustralya A Ligi",
+   "karsilasma": "Adelaide United - CC Mariners",
+   "kanal": "A-Leagues Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "13:00",
+   "spor": "Voleybol",
+   "lig": "TVF Erkekler 1. Lig",
+   "karsilasma": "TVF Spor Lisesi - Melikgazi Bld.",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "13:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Gölbaşı İncek - Eryaman Gelişim",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "13:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Yedidağ - Çaba Spor",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "14:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Kuzey Yıldızları - Anadolu Marmara",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "14:35",
+   "spor": "Basketbol",
+   "lig": "Çin CBA Basketbol Ligi",
+   "karsilasma": "Shanghai - Xinjiang",
+   "kanal": "Euroleague TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "15:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 1. Ligi",
+   "karsilasma": "Konya BB - Final Spor",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "15:00",
+   "spor": "Buz Hokeyi",
+   "lig": "Intercity Buz Hokeyi Süper Ligi",
+   "karsilasma": "Kocaeli Akincilar - Yükseliş SK",
+   "kanal": "Buz Hokeyi TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "15:00",
+   "spor": "Futbol",
+   "lig": "İskoçya Premier Lig",
+   "karsilasma": "Hearts - Hibernian",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "15:30",
+   "spor": "Basketbol",
+   "lig": "Basketbol Süper Ligi",
+   "karsilasma": "Karşıyaka - Tofaş",
+   "kanal": "beIN Sports 5",
+   "platform": [
+    "Digiturk",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "16:00",
+   "spor": "Voleybol",
+   "lig": "TVF Erkekler 1. Lig",
+   "karsilasma": "Galatasaray - Kağıt Spor",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "16:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "TVF Spor Lisesi - Beytepe",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "16:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "İlbank - Başkent Arma",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "16:30",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Galatasaray - Dev Ataşehir",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "17:00",
+   "spor": "Futbol",
+   "lig": "İngiltere Premier Lig",
+   "karsilasma": "Coventry - Chelsea",
+   "kanal": "beIN Connect",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "17:00",
+   "spor": "Hentbol",
+   "lig": "Hentbol Kadinlar Süper Ligi",
+   "karsilasma": "Yalıkavak - Manisa BB",
+   "kanal": "THF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "18:00",
+   "spor": "Basketbol",
+   "lig": "İtalya Basketbol Ligi",
+   "karsilasma": "Olimpia Milano - Maxima Roma",
+   "kanal": "Euroleague TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "18:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 1. Ligi",
+   "karsilasma": "Darüşşafaka - Kahramanmaraş İstiklal",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "18:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol Süper Ligi",
+   "karsilasma": "Bandırma Bordo - Esenler Erokspor",
+   "kanal": "beIN Sports 5",
+   "platform": [
+    "Digiturk",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "18:00",
+   "spor": "Basketbol",
+   "lig": "Kadinlar Basketbol 1. Ligi",
+   "karsilasma": "Darıca Basketbol Feneri - Gallardo",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "18:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Eker Spor - İnegöl Voleybol",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "18:30",
+   "spor": "Buz Hokeyi",
+   "lig": "TBHF Kadinlar Süper Ligi",
+   "karsilasma": "Buz Adamlar GSK - Kocaeli Akincilar",
+   "kanal": "Buz Hokeyi TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "19:00",
+   "spor": "Futbol",
+   "lig": "AFC Şampiyonlar Ligi",
+   "karsilasma": "Al Nassr Riyadh - Al Wasl",
+   "kanal": "Spor Smart, Smart Spor HD",
+   "platform": [
+    "D Smart",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "19:00",
+   "spor": "Futbol",
+   "lig": "AFC Şampiyonlar Ligi",
+   "karsilasma": "Al Nassr Riyadh - Al Wasl",
+   "kanal": "Spor Smart, Smart Spor HD",
+   "platform": [
+    "D Smart",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "19:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Çengelköy - Ataşehir Kartalları",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "19:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Vega Atletik - Ankaragücü",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "19:30",
+   "spor": "Futbol",
+   "lig": "İngiltere Premier Lig",
+   "karsilasma": "Manchester Utd - Nottingham Forest",
+   "kanal": "beIN Connect",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "22:00",
+   "spor": "Futbol",
+   "lig": "İngiltere Premier Lig",
+   "karsilasma": "Crystal Palace - Arsenal",
+   "kanal": "beIN Connect",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "23:00",
+   "spor": "Basketbol",
+   "lig": "İspanya Basketbol Ligi",
+   "karsilasma": "Barcelona - Real Madrid",
+   "kanal": "Spor Smart, Smart Spor HD",
+   "platform": [
+    "D Smart",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "23:30",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Houston Rockets - OKC Thunder",
    "kanal": "Prime Video, S Sport Plus, S Sport",
    "platform": [
     "Disney Plus",
