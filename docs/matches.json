@@ -1,269 +1,7 @@
 {
- "guncelleme": "2026-12-25 13:07",
+ "guncelleme": "2026-12-25 23:28",
  "kaynak": "sporekrani.com",
  "maclar": [
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "12:30",
-   "spor": "Basketbol",
-   "lig": "Kizlar Basketbol Gençler Ligi",
-   "karsilasma": "Turgutlu Bld. - TED Kolejliler",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "12:30",
-   "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Esenler Erokspor - Bursaspor",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "12:30",
-   "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Bahçeşehir Klj - Türk Telekom",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "15:00",
-   "spor": "Basketbol",
-   "lig": "Kizlar Basketbol Gençler Ligi",
-   "karsilasma": "Çağdaş Kolejliler - OGM Orman",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "15:00",
-   "spor": "Basketbol",
-   "lig": "Kizlar Basketbol Gençler Ligi",
-   "karsilasma": "Beşiktaş - Galatasaray",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "15:00",
-   "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Bandırma Bordo - Beşiktaş",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "17:00",
-   "spor": "Basketbol",
-   "lig": "TBF Kadinlar Türkiye Kupasi",
-   "karsilasma": "Galatasaray - Botaş",
-   "kanal": "HT Spor",
-   "platform": [
-    "D Smart",
-    "Digiturk",
-    "Kablo TV",
-    "Tivibu",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "17:30",
-   "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Körfez Basket - Denizli Basket",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "17:30",
-   "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Anadolu Efes - Fenerbahçe Tarfin",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "17:30",
-   "spor": "Basketbol",
-   "lig": "Kizlar Basketbol Gençler Ligi",
-   "karsilasma": "Adana BB - Fenerbahçe",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "18:00",
-   "spor": "Voleybol",
-   "lig": "TVF Kadinlar 2. Lig",
-   "karsilasma": "İstanbul Anka - Altinyurt",
-   "kanal": "TVF Voleybol TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "19:00",
-   "spor": "Basketbol",
-   "lig": "Basketbol Süper Ligi",
-   "karsilasma": "Bahçeşehir Klj - Trabzonspor",
-   "kanal": "beIN Sports 5, beIN Sports Haber",
-   "platform": [
-    "Digiturk",
-    "Kablo TV",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "19:00",
-   "spor": "Basketbol",
-   "lig": "Kizlar Basketbol Gençler Ligi",
-   "karsilasma": "Türkiye - İstanbul Gençlik",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "20:00",
-   "spor": "Basketbol",
-   "lig": "Kizlar Basketbol Gençler Ligi",
-   "karsilasma": "Çankaya Üni. - ÇBK Mersin",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "20:00",
-   "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Galatasaray - Karşıyaka",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "20:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "New York Knicks - SA Spurs",
-   "kanal": "Prime Video, S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "20:00",
-   "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Tofaş - Petkimspor",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-25",
-   "gun": "Cuma",
-   "saat": "20:30",
-   "spor": "Basketbol",
-   "lig": "TBF Kadinlar Türkiye Kupasi",
-   "karsilasma": "Fenerbahçe Tarfin - Nesibe Aydın",
-   "kanal": "HT Spor",
-   "platform": [
-    "D Smart",
-    "Digiturk",
-    "Kablo TV",
-    "Tivibu",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
   {
    "tarih": "2026-12-25",
    "gun": "Cuma",
@@ -1329,7 +1067,7 @@
    "saat": "04:00",
    "spor": "Basketbol",
    "lig": "NBA",
-   "karsilasma": "Dallas Mavericks - Phoenix Suns",
+   "karsilasma": "Chicago Bulls - Detroit Pistons",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -1342,7 +1080,7 @@
    "saat": "04:00",
    "spor": "Basketbol",
    "lig": "NBA",
-   "karsilasma": "Chicago Bulls - Detroit Pistons",
+   "karsilasma": "Dallas Mavericks - Phoenix Suns",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -1367,8 +1105,8 @@
    "gun": "Pazar",
    "saat": "10:00",
    "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Trabzonspor - Denizli Basket",
+   "lig": "Kizlar Basketbol Gençler Ligi",
+   "karsilasma": "Çağdaş Kolejliler - ÇBK Mersin",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
@@ -1395,8 +1133,8 @@
    "gun": "Pazar",
    "saat": "10:00",
    "spor": "Basketbol",
-   "lig": "Kizlar Basketbol Gençler Ligi",
-   "karsilasma": "Çağdaş Kolejliler - ÇBK Mersin",
+   "lig": "Basketbol Gençler Ligi",
+   "karsilasma": "Trabzonspor - Denizli Basket",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
@@ -1479,6 +1217,20 @@
    "gun": "Pazar",
    "saat": "13:00",
    "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Yedidağ - Çaba Spor",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "13:00",
+   "spor": "Voleybol",
    "lig": "TVF Erkekler 1. Lig",
    "karsilasma": "TVF Spor Lisesi - Melikgazi Bld.",
    "kanal": "TVF Voleybol TV Youtube",
@@ -1495,20 +1247,6 @@
    "spor": "Voleybol",
    "lig": "TVF Kadinlar 2. Lig",
    "karsilasma": "Gölbaşı İncek - Eryaman Gelişim",
-   "kanal": "TVF Voleybol TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-27",
-   "gun": "Pazar",
-   "saat": "13:00",
-   "spor": "Voleybol",
-   "lig": "TVF Kadinlar 2. Lig",
-   "karsilasma": "Yedidağ - Çaba Spor",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
@@ -1548,6 +1286,20 @@
    "gun": "Pazar",
    "saat": "15:00",
    "spor": "Basketbol",
+   "lig": "Basketbol Gençler Ligi",
+   "karsilasma": "Petkimspor - Fenerbahçe Tarfin",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "15:00",
+   "spor": "Basketbol",
    "lig": "Kizlar Basketbol Gençler Ligi",
    "karsilasma": "Emlak Konut - İstanbul Gençlik",
    "kanal": "TBF TV Youtube",
@@ -1564,20 +1316,6 @@
    "spor": "Basketbol",
    "lig": "Basketbol Gençler Ligi",
    "karsilasma": "Karşıyaka - Türk Telekom",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-27",
-   "gun": "Pazar",
-   "saat": "15:00",
-   "spor": "Basketbol",
-   "lig": "Basketbol Gençler Ligi",
-   "karsilasma": "Petkimspor - Fenerbahçe Tarfin",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
@@ -1714,20 +1452,6 @@
    "gun": "Pazar",
    "saat": "17:00",
    "spor": "Basketbol",
-   "lig": "Basketbol 2. Ligi",
-   "karsilasma": "Karatay Bld. - Kütahya Bld.",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2026-12-27",
-   "gun": "Pazar",
-   "saat": "17:00",
-   "spor": "Basketbol",
    "lig": "Polonya Basketbol Ligi",
    "karsilasma": "Stal Ostrow Wielkopolski - GTK Gliwice",
    "kanal": "Polonya Basketbol Ligi Youtube",
@@ -1736,6 +1460,20 @@
     "İnternet"
    ],
    "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "17:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Karatay Bld. - Kütahya Bld.",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
   },
   {
    "tarih": "2026-12-27",
@@ -1812,20 +1550,6 @@
    "gun": "Pazar",
    "saat": "18:00",
    "spor": "Basketbol",
-   "lig": "Basketbol Süper Ligi",
-   "karsilasma": "Bandırma Bordo - Esenler Erokspor",
-   "kanal": "beIN Sports 5",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-27",
-   "gun": "Pazar",
-   "saat": "18:00",
-   "spor": "Basketbol",
    "lig": "Kadinlar Basketbol 1. Ligi",
    "karsilasma": "Darıca Basketbol Feneri - Gallardo",
    "kanal": "TBF TV Youtube",
@@ -1834,6 +1558,20 @@
     "İnternet"
    ],
    "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
+   "saat": "18:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol Süper Ligi",
+   "karsilasma": "Bandırma Bordo - Esenler Erokspor",
+   "kanal": "beIN Sports 5",
+   "platform": [
+    "Digiturk",
+    "İnternet"
+   ],
+   "sifresiz": false
   },
   {
    "tarih": "2026-12-27",
@@ -1991,6 +1729,19 @@
   {
    "tarih": "2026-12-27",
    "gun": "Pazar",
+   "saat": "21:00",
+   "spor": "Amerikan Futbolu",
+   "lig": "NFL",
+   "karsilasma": "Pittsburgh Steelers - Carolina Panthers",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-27",
+   "gun": "Pazar",
    "saat": "22:00",
    "spor": "Basketbol",
    "lig": "Polonya Basketbol Ligi",
@@ -2048,6 +1799,32 @@
   {
    "tarih": "2026-12-28",
    "gun": "Pazartesi",
+   "saat": "00:25",
+   "spor": "Amerikan Futbolu",
+   "lig": "NFL",
+   "karsilasma": "Kansas Chiefs - SF 49ers",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-28",
+   "gun": "Pazartesi",
+   "saat": "02:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Cleveland Cavaliers - Washington Wizards",
+   "kanal": "Prime Video",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-28",
+   "gun": "Pazartesi",
    "saat": "02:00",
    "spor": "Basketbol",
    "lig": "NBA",
@@ -2091,19 +1868,6 @@
    "spor": "Basketbol",
    "lig": "NBA",
    "karsilasma": "Sacramento Kings - Utah Jazz",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-28",
-   "gun": "Pazartesi",
-   "saat": "02:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Cleveland Cavaliers - Washington Wizards",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
