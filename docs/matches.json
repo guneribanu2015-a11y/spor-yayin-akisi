@@ -1,140 +1,7 @@
 {
- "guncelleme": "2026-12-29 03:07",
+ "guncelleme": "2026-12-29 13:41",
  "kaynak": "sporekrani.com",
  "maclar": [
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "01:15",
-   "spor": "Dart",
-   "lig": "PDC Dünya Dart Şampiyonasi",
-   "karsilasma": "G.Van Veen - D.Gurney",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NCAA",
-   "karsilasma": "Kentucky Wildcats - Gardner Webb",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Toronto Raptors - NO Pelicans",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Boston Celtics - Cleveland Cavaliers",
-   "kanal": "Prime Video, S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "04:15",
-   "spor": "Amerikan Futbolu",
-   "lig": "NFL",
-   "karsilasma": "Detroit Lions - NY Giants",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "05:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Phoenix Suns - GS Warriors",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "06:00",
-   "spor": "Basketbol",
-   "lig": "NBA G-League",
-   "karsilasma": "San Diego Clippers - Coachella Valley Lakers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "06:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Denver Nuggets - Minnesota TW",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "11:00",
-   "spor": "Futbol",
-   "lig": "Avustralya A Ligi",
-   "karsilasma": "Melbourne Victory - Wellington Phoenix",
-   "kanal": "A-Leagues Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "11:30",
-   "spor": "Basketbol",
-   "lig": "Avustralya NBL",
-   "karsilasma": "Sydney Kings - Melbourne United",
-   "kanal": "Euroleague TV",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
   {
    "tarih": "2026-12-29",
    "gun": "Salı",
@@ -236,6 +103,20 @@
    "tarih": "2026-12-29",
    "gun": "Salı",
    "saat": "21:00",
+   "spor": "Basketbol",
+   "lig": "Polonya Basketbol Ligi",
+   "karsilasma": "Legia Varşova - Trefl Sopot",
+   "kanal": "Polonya Basketbol Ligi Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-29",
+   "gun": "Salı",
+   "saat": "21:00",
    "spor": "Futbol",
    "lig": "İngiltere Championship",
    "karsilasma": "Wrexham - Blackburn",
@@ -251,14 +132,9 @@
    "saat": "21:30",
    "spor": "Basketbol",
    "lig": "Eurocup",
-   "karsilasma": "PAOK - Bahçeşehir Klj",
-   "kanal": "TRT Spor",
+   "karsilasma": "JL Bourg - Chemnitz",
+   "kanal": "Euroleague TV",
    "platform": [
-    "D Smart",
-    "Digiturk",
-    "Kablo TV",
-    "Tivibu",
-    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": true
@@ -269,9 +145,14 @@
    "saat": "21:30",
    "spor": "Basketbol",
    "lig": "Eurocup",
-   "karsilasma": "JL Bourg - Chemnitz",
-   "kanal": "Euroleague TV",
+   "karsilasma": "PAOK - Bahçeşehir Klj",
+   "kanal": "TRT Spor",
    "platform": [
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": true
@@ -333,6 +214,19 @@
    "gun": "Salı",
    "saat": "22:30",
    "spor": "Basketbol",
+   "lig": "Euroleague",
+   "karsilasma": "Baskonia - Valencia Basket",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-29",
+   "gun": "Salı",
+   "saat": "22:30",
+   "spor": "Basketbol",
    "lig": "Eurocup",
    "karsilasma": "Manresa - Balkan",
    "kanal": "Euroleague TV",
@@ -358,23 +252,10 @@
    "tarih": "2026-12-29",
    "gun": "Salı",
    "saat": "22:30",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Baskonia - Valencia Basket",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-29",
-   "gun": "Salı",
-   "saat": "22:30",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Tottenham - Brighton",
-   "kanal": "beIN Sports 4",
+   "karsilasma": "Hull City - Leeds United",
+   "kanal": "beIN Sports 2",
    "platform": [
     "Digiturk",
     "İnternet"
@@ -387,8 +268,8 @@
    "saat": "22:30",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Hull City - Leeds United",
-   "kanal": "beIN Sports 2",
+   "karsilasma": "Tottenham - Brighton",
+   "kanal": "beIN Sports 4",
    "platform": [
     "Digiturk",
     "İnternet"
@@ -472,19 +353,6 @@
    "saat": "03:00",
    "spor": "Basketbol",
    "lig": "NBA",
-   "karsilasma": "Atlanta Hawks - Chicago Bulls",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
    "karsilasma": "Charlotte Hornets - Orlando Magic",
    "kanal": "Prime Video",
    "platform": [
@@ -499,6 +367,19 @@
    "spor": "Basketbol",
    "lig": "NBA",
    "karsilasma": "Indiana Pacers - LA Clippers",
+   "kanal": "Prime Video",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "03:00",
+   "spor": "Basketbol",
+   "lig": "NBA",
+   "karsilasma": "Atlanta Hawks - Chicago Bulls",
    "kanal": "Prime Video",
    "platform": [
     "İnternet"
@@ -781,27 +662,12 @@
    "saat": "22:00",
    "spor": "Basketbol",
    "lig": "Euroleague",
-   "karsilasma": "Bayern Münih - Beşiktaş Fuzul",
-   "kanal": "S Sport Plus, S Sport 2",
+   "karsilasma": "Asvel Villeurbanne - Olympiakos",
+   "kanal": "S Sport Plus",
    "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "22:00",
-   "spor": "Basketbol",
-   "lig": "Eurocup",
-   "karsilasma": "Hapoel Jerusalem - Le Mans Basket",
-   "kanal": "Euroleague TV",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
   },
   {
    "tarih": "2026-12-30",
@@ -821,10 +687,25 @@
    "gun": "Çarşamba",
    "saat": "22:00",
    "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Asvel Villeurbanne - Olympiakos",
-   "kanal": "S Sport Plus",
+   "lig": "Eurocup",
+   "karsilasma": "Hapoel Jerusalem - Le Mans Basket",
+   "kanal": "Euroleague TV",
    "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "22:00",
+   "spor": "Basketbol",
+   "lig": "Euroleague",
+   "karsilasma": "Bayern Münih - Beşiktaş Fuzul",
+   "kanal": "S Sport Plus, S Sport 2",
+   "platform": [
+    "Disney Plus",
+    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": false
@@ -848,21 +729,8 @@
    "saat": "22:30",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Coventry - Brentford",
-   "kanal": "beIN Connect",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "22:30",
-   "spor": "Futbol",
-   "lig": "İngiltere Premier Lig",
-   "karsilasma": "Crystal Palace - Bournemouth",
-   "kanal": "beIN Sports Max 2",
+   "karsilasma": "Fulham - Arsenal",
+   "kanal": "beIN Sports 2",
    "platform": [
     "Digiturk",
     "İnternet"
@@ -875,8 +743,8 @@
    "saat": "22:30",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Fulham - Arsenal",
-   "kanal": "beIN Sports 2",
+   "karsilasma": "Newcastle - Nottingham Forest",
+   "kanal": "beIN Sports Max 1",
    "platform": [
     "Digiturk",
     "İnternet"
@@ -903,10 +771,23 @@
    "saat": "22:30",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Newcastle - Nottingham Forest",
-   "kanal": "beIN Sports Max 1",
+   "karsilasma": "Crystal Palace - Bournemouth",
+   "kanal": "beIN Sports Max 2",
    "platform": [
     "Digiturk",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "22:30",
+   "spor": "Futbol",
+   "lig": "İngiltere Premier Lig",
+   "karsilasma": "Coventry - Brentford",
+   "kanal": "beIN Connect",
+   "platform": [
     "İnternet"
    ],
    "sifresiz": false
