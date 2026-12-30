@@ -1,126 +1,7 @@
 {
- "guncelleme": "2026-12-30 00:46",
+ "guncelleme": "2026-12-30 13:29",
  "kaynak": "sporekrani.com",
  "maclar": [
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Charlotte Hornets - Orlando Magic",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Indiana Pacers - LA Clippers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Atlanta Hawks - Chicago Bulls",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Dallas Mavericks - Miami Heat",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Memphis Grizzlies - SA Spurs",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "OKC Thunder - Milwaukee Bucks",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "06:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Portland TB - Brooklyn Nets",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "06:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Sacramento Kings - Philadelphia 76ers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "06:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "LA Lakers - Houston Rockets",
-   "kanal": "Prime Video, S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
   {
    "tarih": "2026-12-30",
    "gun": "Çarşamba",
@@ -162,6 +43,45 @@
     "İnternet"
    ],
    "sifresiz": true
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "15:30",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "R.Joyce - D.Chisnall",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "15:40",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "L.Humphries - J.Wattimena",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "15:40",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "R.Smith - S.Bunting",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
   },
   {
    "tarih": "2026-12-30",
@@ -219,14 +139,9 @@
    "saat": "20:00",
    "spor": "Basketbol",
    "lig": "Eurocup",
-   "karsilasma": "Tofaş - Slask Wroclaw",
-   "kanal": "TRT Spor",
+   "karsilasma": "Cluj Napoca - Skyliners Frankfurt",
+   "kanal": "Euroleague TV",
    "platform": [
-    "D Smart",
-    "Digiturk",
-    "Kablo TV",
-    "Tivibu",
-    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": true
@@ -250,9 +165,14 @@
    "saat": "20:00",
    "spor": "Basketbol",
    "lig": "Eurocup",
-   "karsilasma": "Cluj Napoca - Skyliners Frankfurt",
-   "kanal": "Euroleague TV",
+   "karsilasma": "Tofaş - Slask Wroclaw",
+   "kanal": "TRT Spor",
    "platform": [
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": true
@@ -317,6 +237,21 @@
    "saat": "22:00",
    "spor": "Basketbol",
    "lig": "Euroleague",
+   "karsilasma": "Bayern Münih - Beşiktaş Fuzul",
+   "kanal": "S Sport Plus, S Sport 2",
+   "platform": [
+    "Disney Plus",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "22:00",
+   "spor": "Basketbol",
+   "lig": "Euroleague",
    "karsilasma": "Asvel Villeurbanne - Olympiakos",
    "kanal": "S Sport Plus",
    "platform": [
@@ -354,13 +289,11 @@
    "tarih": "2026-12-30",
    "gun": "Çarşamba",
    "saat": "22:00",
-   "spor": "Basketbol",
-   "lig": "Euroleague",
-   "karsilasma": "Bayern Münih - Beşiktaş Fuzul",
-   "kanal": "S Sport Plus, S Sport 2",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "A.Soutar - C.Crabtree",
+   "kanal": "S Sport Plus",
    "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": false
@@ -384,8 +317,21 @@
    "saat": "22:30",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Fulham - Arsenal",
-   "kanal": "beIN Sports 2",
+   "karsilasma": "Coventry - Brentford",
+   "kanal": "beIN Connect",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "22:30",
+   "spor": "Futbol",
+   "lig": "İngiltere Premier Lig",
+   "karsilasma": "Crystal Palace - Bournemouth",
+   "kanal": "beIN Sports Max 2",
    "platform": [
     "Digiturk",
     "İnternet"
@@ -398,8 +344,8 @@
    "saat": "22:30",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Newcastle - Nottingham Forest",
-   "kanal": "beIN Sports Max 1",
+   "karsilasma": "Fulham - Arsenal",
+   "kanal": "beIN Sports 2",
    "platform": [
     "Digiturk",
     "İnternet"
@@ -426,23 +372,10 @@
    "saat": "22:30",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Crystal Palace - Bournemouth",
-   "kanal": "beIN Sports Max 2",
+   "karsilasma": "Newcastle - Nottingham Forest",
+   "kanal": "beIN Sports Max 1",
    "platform": [
     "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-30",
-   "gun": "Çarşamba",
-   "saat": "22:30",
-   "spor": "Futbol",
-   "lig": "İngiltere Premier Lig",
-   "karsilasma": "Coventry - Brentford",
-   "kanal": "beIN Connect",
-   "platform": [
     "İnternet"
    ],
    "sifresiz": false
@@ -504,6 +437,32 @@
    "sifresiz": false
   },
   {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "saat": "23:45",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "A.Gilding - M.Schindler",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2026-12-31",
+   "gun": "Perşembe",
+   "saat": "01:15",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "D.Gurney - G.Anderson",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
    "tarih": "2026-12-31",
    "gun": "Perşembe",
    "saat": "03:00",
@@ -521,9 +480,9 @@
    "gun": "Perşembe",
    "saat": "03:30",
    "spor": "Basketbol",
-   "lig": "NCAA Amerikan Futbolu",
-   "karsilasma": "Utah Utes - Miami",
-   "kanal": "S Sport Plus",
+   "lig": "NBA",
+   "karsilasma": "Toronto Raptors - Washington Wizards",
+   "kanal": "Prime Video",
    "platform": [
     "İnternet"
    ],
@@ -534,9 +493,9 @@
    "gun": "Perşembe",
    "saat": "03:30",
    "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Toronto Raptors - Washington Wizards",
-   "kanal": "Prime Video",
+   "lig": "NCAA Amerikan Futbolu",
+   "karsilasma": "Utah Utes - Miami",
+   "kanal": "S Sport Plus",
    "platform": [
     "İnternet"
    ],
