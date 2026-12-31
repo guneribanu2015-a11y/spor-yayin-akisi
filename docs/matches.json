@@ -1,127 +1,7 @@
 {
- "guncelleme": "2026-12-31 00:10",
+ "guncelleme": "2026-12-31 13:28",
  "kaynak": "sporekrani.com",
  "maclar": [
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "01:15",
-   "spor": "Dart",
-   "lig": "PDC Dünya Dart Şampiyonasi",
-   "karsilasma": "D.Gurney - G.Anderson",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "03:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Detroit Pistons - NO Pelicans",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Toronto Raptors - Washington Wizards",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NCAA Amerikan Futbolu",
-   "karsilasma": "Utah Utes - Miami",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Chicago Bulls - Boston Celtics",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "05:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Phoenix Suns - Philadelphia 76ers",
-   "kanal": "Prime Video, S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "05:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Utah Jazz - New York Knicks",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "06:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "GS Warriors - Houston Rockets",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2026-12-31",
-   "gun": "Perşembe",
-   "saat": "11:00",
-   "spor": "Futbol",
-   "lig": "Avustralya A Ligi",
-   "karsilasma": "CC Mariners - Melbourne City",
-   "kanal": "A-Leagues Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
   {
    "tarih": "2026-12-31",
    "gun": "Perşembe",
@@ -489,9 +369,9 @@
    "gun": "Cumartesi",
    "saat": "04:00",
    "spor": "Basketbol",
-   "lig": "NCAA",
-   "karsilasma": "Wake Forest - Texas Longhorns",
-   "kanal": "S Sport Plus",
+   "lig": "NBA",
+   "karsilasma": "Milwaukee Bucks - Philadelphia 76ers",
+   "kanal": "Prime Video",
    "platform": [
     "İnternet"
    ],
@@ -502,9 +382,9 @@
    "gun": "Cumartesi",
    "saat": "04:00",
    "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Milwaukee Bucks - Philadelphia 76ers",
-   "kanal": "Prime Video",
+   "lig": "NCAA",
+   "karsilasma": "Wake Forest - Texas Longhorns",
+   "kanal": "S Sport Plus",
    "platform": [
     "İnternet"
    ],
@@ -695,20 +575,6 @@
    "saat": "13:00",
    "spor": "Voleybol",
    "lig": "TVF Kadinlar 2. Lig",
-   "karsilasma": "Çaba Spor - TED Kolejliler",
-   "kanal": "TVF Voleybol TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "13:00",
-   "spor": "Voleybol",
-   "lig": "TVF Kadinlar 2. Lig",
    "karsilasma": "English Time Spor - Yedidağ",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
@@ -738,6 +604,20 @@
    "spor": "Voleybol",
    "lig": "TVF Sultanlar Ligi",
    "karsilasma": "THY - Afyon Bld.",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-02",
+   "gun": "Cumartesi",
+   "saat": "13:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Çaba Spor - TED Kolejliler",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
@@ -872,7 +752,7 @@
    "saat": "16:00",
    "spor": "Basketbol",
    "lig": "Basketbol 1. Ligi",
-   "karsilasma": "Ankaragücü - Harem Spor",
+   "karsilasma": "OGM Orman - Büyükçekmece",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
@@ -886,7 +766,7 @@
    "saat": "16:00",
    "spor": "Basketbol",
    "lig": "Basketbol 1. Ligi",
-   "karsilasma": "OGM Orman - Büyükçekmece",
+   "karsilasma": "Ankaragücü - Harem Spor",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
@@ -915,7 +795,7 @@
    "saat": "16:00",
    "spor": "Voleybol",
    "lig": "TVF Kadinlar 2. Lig",
-   "karsilasma": "Beytepe - Vega Atletik",
+   "karsilasma": "Ankara Barosu - TVF Spor Lisesi",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
@@ -929,7 +809,7 @@
    "saat": "16:00",
    "spor": "Voleybol",
    "lig": "TVF Kadinlar 2. Lig",
-   "karsilasma": "Ankara Barosu - TVF Spor Lisesi",
+   "karsilasma": "Beytepe - Vega Atletik",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
@@ -1026,19 +906,6 @@
   {
    "tarih": "2027-01-02",
    "gun": "Cumartesi",
-   "saat": "17:30",
-   "spor": "Buz Hokeyi",
-   "lig": "Intercity Buz Hokeyi Süper Ligi",
-   "karsilasma": "Yükseliş SK - Kocaeli Akincilar",
-   "kanal": "Buz Hokeyi TV",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
    "saat": "18:00",
    "spor": "Basketbol",
    "lig": "Basketbol Süper Ligi",
@@ -1056,8 +923,8 @@
    "saat": "18:00",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Brentford - Crystal Palace",
-   "kanal": "beIN Sports Max 1",
+   "karsilasma": "Arsenal - Ipswich Town",
+   "kanal": "beIN Sports 3",
    "platform": [
     "Digiturk",
     "İnternet"
@@ -1112,8 +979,8 @@
    "saat": "18:00",
    "spor": "Futbol",
    "lig": "İngiltere Premier Lig",
-   "karsilasma": "Arsenal - Ipswich Town",
-   "kanal": "beIN Sports 3",
+   "karsilasma": "Brentford - Crystal Palace",
+   "kanal": "beIN Sports Max 1",
    "platform": [
     "Digiturk",
     "İnternet"
@@ -1143,6 +1010,19 @@
    "lig": "İtalya Basketbol Ligi",
    "karsilasma": "Olimpia Milano - Varese",
    "kanal": "Euroleague TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-02",
+   "gun": "Cumartesi",
+   "saat": "19:00",
+   "spor": "Buz Hokeyi",
+   "lig": "Intercity Buz Hokeyi Süper Ligi",
+   "karsilasma": "Yükseliş SK - Kocaeli Akincilar",
+   "kanal": "Buz Hokeyi TV",
    "platform": [
     "İnternet"
    ],
@@ -1183,8 +1063,8 @@
    "gun": "Cumartesi",
    "saat": "19:00",
    "spor": "Voleybol",
-   "lig": "TVF Sultanlar Ligi",
-   "karsilasma": "İlbank - Zeren Spor",
+   "lig": "TVF Kadinlar 2. Lig",
+   "karsilasma": "Fenerbahçe Medicana - İstanbul Anka",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
@@ -1225,8 +1105,8 @@
    "gun": "Cumartesi",
    "saat": "19:00",
    "spor": "Voleybol",
-   "lig": "TVF Kadinlar 2. Lig",
-   "karsilasma": "Fenerbahçe Medicana - İstanbul Anka",
+   "lig": "TVF Sultanlar Ligi",
+   "karsilasma": "İlbank - Zeren Spor",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
@@ -1692,20 +1572,6 @@
    "gun": "Pazar",
    "saat": "13:00",
    "spor": "Voleybol",
-   "lig": "TVF Kadinlar 1. Lig",
-   "karsilasma": "İlbank - 07 Mega Spor",
-   "kanal": "TVF Voleybol TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2027-01-03",
-   "gun": "Pazar",
-   "saat": "13:00",
-   "spor": "Voleybol",
    "lig": "TVF Kadinlar 2. Lig",
    "karsilasma": "Eryaman Gelişim - Çayyolu Sportsa",
    "kanal": "TVF Voleybol TV Youtube",
@@ -1746,13 +1612,54 @@
   {
    "tarih": "2027-01-03",
    "gun": "Pazar",
+   "saat": "13:00",
+   "spor": "Voleybol",
+   "lig": "TVF Kadinlar 1. Lig",
+   "karsilasma": "İlbank - 07 Mega Spor",
+   "kanal": "TVF Voleybol TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
    "saat": "14:00",
    "spor": "Basketbol",
-   "lig": "Kadinlar Basketbol Süper Ligi",
-   "karsilasma": "Emlak Konut - OGM Orman",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Antalya Gençlik PB - İlkler Şehri Uşak",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "14:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Akhisar Bel - Çorum Bld.",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "14:00",
+   "spor": "Basketbol",
+   "lig": "İtalya Basketbol Ligi",
+   "karsilasma": "Basket Napoli - Virtus Bologna",
+   "kanal": "Euroleague TV",
+   "platform": [
     "İnternet"
    ],
    "sifresiz": true
@@ -1780,10 +1687,11 @@
    "gun": "Pazar",
    "saat": "14:00",
    "spor": "Basketbol",
-   "lig": "İtalya Basketbol Ligi",
-   "karsilasma": "Basket Napoli - Virtus Bologna",
-   "kanal": "Euroleague TV",
+   "lig": "Kadinlar Basketbol Süper Ligi",
+   "karsilasma": "Emlak Konut - OGM Orman",
+   "kanal": "TBF TV Youtube",
    "platform": [
+    "Youtube",
     "İnternet"
    ],
    "sifresiz": true
@@ -1876,6 +1784,20 @@
    "tarih": "2027-01-03",
    "gun": "Pazar",
    "saat": "15:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Kağıtspor - Egospor",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "15:00",
    "spor": "Futbol",
    "lig": "İskoçya Premier Lig",
    "karsilasma": "Glasgow Rangers - Celtic",
@@ -1891,7 +1813,7 @@
    "saat": "15:00",
    "spor": "Hentbol",
    "lig": "Hentbol Kadinlar Süper Ligi",
-   "karsilasma": "Manisa BB - Odunpazari",
+   "karsilasma": "Ortahisar Bld - Bursa BB",
    "kanal": "THF TV Youtube",
    "platform": [
     "Youtube",
@@ -1905,7 +1827,7 @@
    "saat": "15:00",
    "spor": "Hentbol",
    "lig": "Hentbol Kadinlar Süper Ligi",
-   "karsilasma": "Ortahisar Bld - Bursa BB",
+   "karsilasma": "Manisa BB - Odunpazari",
    "kanal": "THF TV Youtube",
    "platform": [
     "Youtube",
@@ -1946,8 +1868,22 @@
    "gun": "Pazar",
    "saat": "16:00",
    "spor": "Basketbol",
-   "lig": "Basketbol 1. Ligi",
-   "karsilasma": "Final Spor - iLab Basketbol",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Türk Telekom Gelişim - Teşvikiye",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "16:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Konya Gelişim - Güngören Doruk",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
@@ -1962,6 +1898,20 @@
    "spor": "Basketbol",
    "lig": "Kadinlar Basketbol Süper Ligi",
    "karsilasma": "Kayseri Basket - Fenerbahçe Tarfin",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "16:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 1. Ligi",
+   "karsilasma": "Final Spor - iLab Basketbol",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
@@ -2017,8 +1967,8 @@
    "gun": "Pazar",
    "saat": "16:00",
    "spor": "Voleybol",
-   "lig": "TVF Kadinlar 1. Lig",
-   "karsilasma": "BB Ankaraspor - Merinos",
+   "lig": "TVF Erkekler 2. Lig",
+   "karsilasma": "Maliye Voleybol - Seydişehir Bld.",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
@@ -2031,8 +1981,8 @@
    "gun": "Pazar",
    "saat": "16:00",
    "spor": "Voleybol",
-   "lig": "TVF Erkekler 2. Lig",
-   "karsilasma": "Maliye Voleybol - Seydişehir Bld.",
+   "lig": "TVF Kadinlar 1. Lig",
+   "karsilasma": "BB Ankaraspor - Merinos",
    "kanal": "TVF Voleybol TV Youtube",
    "platform": [
     "Youtube",
@@ -2108,6 +2058,20 @@
    "tarih": "2027-01-03",
    "gun": "Pazar",
    "saat": "17:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Kütahya Bld. - Manisa BB",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "17:00",
    "spor": "Futbol",
    "lig": "Fransa Ligue 1",
    "karsilasma": "Le Mans - Lyon",
@@ -2163,12 +2127,13 @@
   {
    "tarih": "2027-01-03",
    "gun": "Pazar",
-   "saat": "17:30",
-   "spor": "Buz Hokeyi",
-   "lig": "Intercity Buz Hokeyi Süper Ligi",
-   "karsilasma": "Yükseliş SK - Kocaeli Akincilar",
-   "kanal": "Buz Hokeyi TV",
+   "saat": "18:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 1. Ligi",
+   "karsilasma": "Darüşşafaka - TED Kolejliler",
+   "kanal": "TBF TV Youtube",
    "platform": [
+    "Youtube",
     "İnternet"
    ],
    "sifresiz": true
@@ -2178,8 +2143,36 @@
    "gun": "Pazar",
    "saat": "18:00",
    "spor": "Basketbol",
-   "lig": "Basketbol 1. Ligi",
-   "karsilasma": "Darüşşafaka - TED Kolejliler",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Watergarden HT - Bayrampaşa Bld.",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "18:00",
+   "spor": "Basketbol",
+   "lig": "Basketbol 2. Ligi",
+   "karsilasma": "Petkimspor Gelişim - Kerasusspor",
+   "kanal": "TBF TV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "18:00",
+   "spor": "Basketbol",
+   "lig": "Kadinlar Basketbol 1. Ligi",
+   "karsilasma": "Seçil Kauçuk Mersin Basket - Bodrum Basket",
    "kanal": "TBF TV Youtube",
    "platform": [
     "Youtube",
@@ -2204,20 +2197,6 @@
   {
    "tarih": "2027-01-03",
    "gun": "Pazar",
-   "saat": "18:00",
-   "spor": "Basketbol",
-   "lig": "Kadinlar Basketbol 1. Ligi",
-   "karsilasma": "Seçil Kauçuk Mersin Basket - Bodrum Basket",
-   "kanal": "TBF TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
-  {
-   "tarih": "2027-01-03",
-   "gun": "Pazar",
    "saat": "18:15",
    "spor": "Futbol",
    "lig": "İspanya La Liga",
@@ -2238,6 +2217,19 @@
    "lig": "Fransa Basketbol Ligi LNB",
    "karsilasma": "Nancy - JL Bourg",
    "kanal": "Euroleague TV",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "19:00",
+   "spor": "Buz Hokeyi",
+   "lig": "Intercity Buz Hokeyi Süper Ligi",
+   "karsilasma": "Yükseliş SK - Kocaeli Akincilar",
+   "kanal": "Buz Hokeyi TV",
    "platform": [
     "İnternet"
    ],
@@ -2814,6 +2806,20 @@
   {
    "tarih": "2027-01-05",
    "gun": "Salı",
+   "saat": "20:00",
+   "spor": "Voleybol",
+   "lig": "CEV Erkekler Şampiyonlar Ligi",
+   "karsilasma": "Dinamo Bükreş - Ziraat Bankkart",
+   "kanal": "CEV Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2027-01-05",
+   "gun": "Salı",
    "saat": "20:30",
    "spor": "Futbol",
    "lig": "İtalya Serie A",
@@ -2954,6 +2960,20 @@
    "karsilasma": "Milan - Fiorentina",
    "kanal": "S Sport Plus",
    "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2027-01-05",
+   "gun": "Salı",
+   "saat": "23:00",
+   "spor": "Voleybol",
+   "lig": "CEV Erkekler Şampiyonlar Ligi",
+   "karsilasma": "Montpellier - Perugia",
+   "kanal": "CEV Youtube",
+   "platform": [
+    "Youtube",
     "İnternet"
    ],
    "sifresiz": false
