@@ -1,128 +1,7 @@
 {
- "guncelleme": "2027-01-01 00:16",
+ "guncelleme": "2027-01-01 13:52",
  "kaynak": "sporekrani.com",
  "maclar": [
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "00:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Minnesota TW - Denver Nuggets",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "02:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Sacramento Kings - Brooklyn Nets",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "NO Pelicans - LA Lakers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "OKC Thunder - Miami Heat",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "05:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Phoenix Suns - New York Knicks",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "05:00",
-   "spor": "Tenis",
-   "lig": "ATP United Cup",
-   "karsilasma": "D.Prizmic - A.Shevchenko",
-   "kanal": "beIN Sports Max 1",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "07:00",
-   "spor": "Futbol",
-   "lig": "Avustralya A Ligi",
-   "karsilasma": "Auckland FC - Adelaide United",
-   "kanal": "A-Leagues Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "07:00",
-   "spor": "Tenis",
-   "lig": "WTA United Cup",
-   "karsilasma": "D.Vekic - Y.Putintseva",
-   "kanal": "beIN Sports Max 1",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-01",
-   "gun": "Cuma",
-   "saat": "11:00",
-   "spor": "Futbol",
-   "lig": "Avustralya A Ligi",
-   "karsilasma": "WS Wanderers - Macarthur Bulls",
-   "kanal": "A-Leagues Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
   {
    "tarih": "2027-01-01",
    "gun": "Cuma",
@@ -2640,6 +2519,24 @@
   {
    "tarih": "2027-01-04",
    "gun": "Pazartesi",
+   "saat": "20:30",
+   "spor": "Futbol",
+   "lig": "TFF Süper Kupa",
+   "karsilasma": "Galatasaray - Konyaspor",
+   "kanal": "ATV",
+   "platform": [
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-04",
+   "gun": "Pazartesi",
    "saat": "21:00",
    "spor": "Futbol",
    "lig": "İspanya La Liga 2",
@@ -2820,8 +2717,26 @@
    "gun": "Salı",
    "saat": "20:30",
    "spor": "Futbol",
+   "lig": "TFF Süper Kupa",
+   "karsilasma": "Trabzonspor - Fenerbahçe",
+   "kanal": "ATV",
+   "platform": [
+    "D Smart",
+    "Digiturk",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": true
+  },
+  {
+   "tarih": "2027-01-05",
+   "gun": "Salı",
+   "saat": "20:30",
+   "spor": "Futbol",
    "lig": "İtalya Serie A",
-   "karsilasma": "Genoa - Monza",
+   "karsilasma": "Venezia - Roma",
    "kanal": "S Sport Plus",
    "platform": [
     "İnternet"
@@ -2834,7 +2749,7 @@
    "saat": "20:30",
    "spor": "Futbol",
    "lig": "İtalya Serie A",
-   "karsilasma": "Venezia - Roma",
+   "karsilasma": "Genoa - Monza",
    "kanal": "S Sport Plus",
    "platform": [
     "İnternet"
@@ -2861,7 +2776,7 @@
    "saat": "22:00",
    "spor": "ESpor",
    "lig": "TEFL Türkiye Espor Futbol Ligi",
-   "karsilasma": "Beşiktaş - Kayserispor",
+   "karsilasma": "Gaziantep FK - Trabzonspor",
    "kanal": "TEFL Youtube",
    "platform": [
     "Youtube",
@@ -2889,7 +2804,7 @@
    "saat": "22:00",
    "spor": "ESpor",
    "lig": "TEFL Türkiye Espor Futbol Ligi",
-   "karsilasma": "Gaziantep FK - Trabzonspor",
+   "karsilasma": "Beşiktaş - Kayserispor",
    "kanal": "TEFL Youtube",
    "platform": [
     "Youtube",
