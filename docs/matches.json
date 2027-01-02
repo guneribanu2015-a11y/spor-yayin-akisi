@@ -1,194 +1,7 @@
 {
- "guncelleme": "2027-01-02 00:38",
+ "guncelleme": "2027-01-02 13:06",
  "kaynak": "sporekrani.com",
  "maclar": [
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "01:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Washington Wizards - SA Spurs",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "02:30",
-   "spor": "Tenis",
-   "lig": "WTA United Cup",
-   "karsilasma": "D.Parry - E.Raducanu",
-   "kanal": "beIN Connect",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Detroit Pistons - Orlando Magic",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "03:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Toronto Raptors - LA Clippers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NCAA",
-   "karsilasma": "Wake Forest - Texas Longhorns",
-   "kanal": "S Sport Plus",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "04:00",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Milwaukee Bucks - Philadelphia 76ers",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "04:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Houston Rockets - Dallas Mavericks",
-   "kanal": "Prime Video, S Sport Plus, S Sport",
-   "platform": [
-    "Disney Plus",
-    "Turkcell TV+",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "04:30",
-   "spor": "Tenis",
-   "lig": "ATP United Cup",
-   "karsilasma": "A.Fils - A.Fery",
-   "kanal": "beIN Connect",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "05:00",
-   "spor": "Tenis",
-   "lig": "WTA United Cup",
-   "karsilasma": "E.Cocciaretto - C.Tauson",
-   "kanal": "beIN Connect",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "05:30",
-   "spor": "Basketbol",
-   "lig": "NBA",
-   "karsilasma": "Utah Jazz - Boston Celtics",
-   "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "07:00",
-   "spor": "Futbol",
-   "lig": "Avustralya A Ligi",
-   "karsilasma": "Wellington Phoenix - Newcastle Jets",
-   "kanal": "A-Leagues Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "07:00",
-   "spor": "Tenis",
-   "lig": "ATP United Cup",
-   "karsilasma": "F.Cobolli - H.Rune",
-   "kanal": "beIN Connect",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "09:30",
-   "spor": "Tenis",
-   "lig": "WTA United Cup",
-   "karsilasma": "L.Noskova - M.Sakkari",
-   "kanal": "beIN Sports Max 1",
-   "platform": [
-    "Digiturk",
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-02",
-   "gun": "Cumartesi",
-   "saat": "11:00",
-   "spor": "Voleybol",
-   "lig": "TVF Kadinlar 2. Lig",
-   "karsilasma": "Ankaragücü - Gölbaşı İncek",
-   "kanal": "TVF Voleybol TV Youtube",
-   "platform": [
-    "Youtube",
-    "İnternet"
-   ],
-   "sifresiz": true
-  },
   {
    "tarih": "2027-01-02",
    "gun": "Cumartesi",
@@ -397,6 +210,20 @@
    "tarih": "2027-01-02",
    "gun": "Cumartesi",
    "saat": "14:30",
+   "spor": "Basketbol",
+   "lig": "Polonya Basketbol Ligi",
+   "karsilasma": "Gornik Walbrzych - Czarni Slupsk",
+   "kanal": "Polonya Basketbol Ligi Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2027-01-02",
+   "gun": "Cumartesi",
+   "saat": "14:30",
    "spor": "Futbol",
    "lig": "İtalya Serie A",
    "karsilasma": "Cagliari - Genoa",
@@ -557,11 +384,27 @@
    "tarih": "2027-01-02",
    "gun": "Cumartesi",
    "saat": "17:00",
+   "spor": "Basketbol",
+   "lig": "Polonya Basketbol Ligi",
+   "karsilasma": "Twarde Pierniki Torun - Dziki Warszawa",
+   "kanal": "Polonya Basketbol Ligi Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2027-01-02",
+   "gun": "Cumartesi",
+   "saat": "17:00",
    "spor": "Futbol",
    "lig": "İtalya Serie A",
    "karsilasma": "Fiorentina - Lazio",
-   "kanal": "S Sport Plus",
+   "kanal": "S Sport Plus, S Sport 2",
    "platform": [
+    "Disney Plus",
+    "Turkcell TV+",
     "İnternet"
    ],
    "sifresiz": false
@@ -891,6 +734,33 @@
   {
    "tarih": "2027-01-02",
    "gun": "Cumartesi",
+   "saat": "22:00",
+   "spor": "Basketbol",
+   "lig": "İtalya Basketbol Ligi",
+   "karsilasma": "Reggiana - BC Roma",
+   "kanal": "İtalya Basketbol Ligi Youtube",
+   "platform": [
+    "Youtube",
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2027-01-02",
+   "gun": "Cumartesi",
+   "saat": "22:30",
+   "spor": "Dart",
+   "lig": "PDC Dünya Dart Şampiyonasi",
+   "karsilasma": "R.Smith - R.Joyce",
+   "kanal": "S Sport Plus",
+   "platform": [
+    "İnternet"
+   ],
+   "sifresiz": false
+  },
+  {
+   "tarih": "2027-01-02",
+   "gun": "Cumartesi",
    "saat": "22:45",
    "spor": "Futbol",
    "lig": "İtalya Serie A",
@@ -1009,19 +879,6 @@
    "lig": "NBA",
    "karsilasma": "Denver Nuggets - New York Knicks",
    "kanal": "Prime Video",
-   "platform": [
-    "İnternet"
-   ],
-   "sifresiz": false
-  },
-  {
-   "tarih": "2027-01-03",
-   "gun": "Pazar",
-   "saat": "02:00",
-   "spor": "Basketbol",
-   "lig": "NCAA",
-   "karsilasma": "Texas Longhorns - Florida Gators",
-   "kanal": "S Sport Plus",
    "platform": [
     "İnternet"
    ],
@@ -1228,6 +1085,25 @@
     "İnternet"
    ],
    "sifresiz": false
+  },
+  {
+   "tarih": "2027-01-03",
+   "gun": "Pazar",
+   "saat": "12:00",
+   "spor": "Basketbol",
+   "lig": "Tekerlekli Sandalye Basketbol Süper Ligi",
+   "karsilasma": "Fenerbahçe İstanbul Jet - Pamukkale Bld.",
+   "kanal": "FB TV",
+   "platform": [
+    "D Smart",
+    "Digiturk",
+    "Fil Box",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
+    "İnternet"
+   ],
+   "sifresiz": true
   },
   {
    "tarih": "2027-01-03",
@@ -1723,8 +1599,14 @@
    "spor": "Basketbol",
    "lig": "Basketbol 1. Ligi",
    "karsilasma": "Fenerbahçe Gelişim - Balıkesir BB",
-   "kanal": "TBF TV Youtube",
+   "kanal": "FB TV, TBF TV Youtube",
    "platform": [
+    "D Smart",
+    "Digiturk",
+    "Fil Box",
+    "Kablo TV",
+    "Tivibu",
+    "Turkcell TV+",
     "Youtube",
     "İnternet"
    ],
